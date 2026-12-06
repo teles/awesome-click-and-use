@@ -98,6 +98,7 @@ Useful and awesome online tools that I often use. No download, no signup require
 - [Emojipedia](https://emojipedia.org/) - Emojis list for copy and paste
 - [markdown-to-ast (textlint)](https://textlint.org/markdown-to-ast/example/) - Convert Markdown into an AST (Abstract Syntax Tree); useful for programmatic analysis, validation, or transformation of Markdown documents.
 - [Remove duplicated lines](https://www.textfixer.com/tools/remove-duplicate-lines.php) - Remove duplicated lines and sort text lines
+- [Word Counter](https://quiktoolshub.com/tools/word-counter) - Count words and characters as you type, with reading time, no signup required
 
 ## Web Development Utilities
 
