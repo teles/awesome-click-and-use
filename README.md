@@ -88,6 +88,7 @@ Useful and awesome online tools that I often use. No download, no signup require
 
 ## SEO
 
+- [Aeglia SEO Tools](https://aeglia.com/seo-tools/) - Free SEO checker, keyword tool, SERP simulator and XML sitemap generator, no signup
 - [Bulk Redirect Checker Tool](https://www.redirect-checker.org/bulk-redirect-checker.php) - Check multiple redirects
 - [LinkedIn Post Checker](https://www.linkedin.com/post-inspector/inspect/teles.dev.br) - Check metadata for your page
 - [Rich Results](https://search.google.com/test/rich-results) - Check your structured data
