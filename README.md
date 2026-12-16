@@ -105,3 +105,6 @@ Useful and awesome online tools that I often use. No download, no signup require
 - [Mocky Designer](https://designer.mocky.io/design) - Create and customize mock APIs instantly, with options to design and share JSON responses.
 - [ReqBin](https://reqbin.com/) - Online tool for testing HTTP requests, including GET, POST, PUT, and DELETE, directly in the browser.
 - [Visual CSP](https://visual-csp.pages.dev/) - A visual tool for building and understanding Content Security Policy (CSP) headers.
+- [CalcCanopy UUID Generator](https://calccanopy.com/tools/uuid-generator/) - Random version 4 UUIDs (GUIDs) in your browser, in bulk and in several formats
+- [CalcCanopy Unix Timestamp Converter](https://calccanopy.com/converters/unix-timestamp/) - Epoch time in seconds or milliseconds to a date in UTC or your time zone, and back
+- [CalcCanopy JSON Formatter](https://calccanopy.com/tools/json-formatter/) - Format, validate or minify JSON, with the line and column of any error
