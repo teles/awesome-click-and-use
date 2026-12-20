@@ -65,6 +65,10 @@ Useful and awesome online tools that I often use. No download, no signup require
 - [SVG Viewer](https://www.svgviewer.dev/) - SVG to png, react, data uri and more
 - [Tiny png](https://tinypng.com/) - Minify jpg, png and webp images
 
+## Productivity
+
+- [Pairmodoro](https://pairmodoro.com/) - Group pomodoro timer: share a link and focus with 2 to 8 people on the same clock; the chat opens only on breaks
+
 ## Regex
 
 - [AutoRegex](https://www.autoregex.xyz/) - Convert from English to RegEx with Natural Language Processing
