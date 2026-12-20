@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "meta": {
     "source": "local:/home/runner/work/awesome-click-and-use/awesome-click-and-use/README.md",
-    "generatedAt": "2026-03-01T22:45:06.564Z",
+    "generatedAt": "2026-12-20T21:29:50.958Z",
     "fieldWeights": {
       "title": 2,
       "description": 1,
@@ -10,8 +10,8 @@
     }
   },
   "stats": {
-    "docs": 63,
-    "terms": 273
+    "docs": 64,
+    "terms": 284
   },
   "docs": {
     "chatgpt": {
@@ -214,6 +214,11 @@
       "url": "https://tinypng.com/",
       "sectionId": "image-manipulation"
     },
+    "pairmodoro": {
+      "title": "Pairmodoro",
+      "url": "https://pairmodoro.com/",
+      "sectionId": "productivity"
+    },
     "autoregex": {
       "title": "AutoRegex",
       "url": "https://www.autoregex.xyz/",
@@ -331,6 +336,18 @@
     }
   },
   "terms": {
+    "2": [
+      {
+        "id": "pairmodoro",
+        "f": 1
+      }
+    ],
+    "8": [
+      {
+        "id": "pairmodoro",
+        "f": 1
+      }
+    ],
     "chatgpt": [
       {
         "id": "chatgpt",
@@ -1473,6 +1490,10 @@
         "f": 1
       },
       {
+        "id": "pairmodoro",
+        "f": 1
+      },
+      {
         "id": "asciinema",
         "f": 1
       },
@@ -1952,6 +1973,60 @@
     "jpg": [
       {
         "id": "tiny-png",
+        "f": 1
+      }
+    ],
+    "pairmodoro": [
+      {
+        "id": "pairmodoro",
+        "f": 2
+      }
+    ],
+    "pomodoro": [
+      {
+        "id": "pairmodoro",
+        "f": 1
+      }
+    ],
+    "timer": [
+      {
+        "id": "pairmodoro",
+        "f": 1
+      }
+    ],
+    "link": [
+      {
+        "id": "pairmodoro",
+        "f": 1
+      }
+    ],
+    "focus": [
+      {
+        "id": "pairmodoro",
+        "f": 1
+      }
+    ],
+    "people": [
+      {
+        "id": "pairmodoro",
+        "f": 1
+      }
+    ],
+    "clock": [
+      {
+        "id": "pairmodoro",
+        "f": 1
+      }
+    ],
+    "chat": [
+      {
+        "id": "pairmodoro",
+        "f": 1
+      }
+    ],
+    "breaks": [
+      {
+        "id": "pairmodoro",
         "f": 1
       }
     ],

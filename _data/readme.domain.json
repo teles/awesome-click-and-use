@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "meta": {
     "title": "Awesome Click and Use",
-    "generatedAt": "2026-03-01T22:45:06.564Z",
+    "generatedAt": "2026-12-20T21:29:50.958Z",
     "source": "local:/home/runner/work/awesome-click-and-use/awesome-click-and-use/README.md",
     "language": "en"
   },
@@ -72,11 +72,20 @@
       "descriptionHtml": null
     },
     {
+      "id": "productivity",
+      "title": "Productivity",
+      "parentId": null,
+      "depth": 0,
+      "order": 7,
+      "path": "productivity",
+      "descriptionHtml": null
+    },
+    {
       "id": "regex",
       "title": "Regex",
       "parentId": null,
       "depth": 0,
-      "order": 7,
+      "order": 8,
       "path": "regex",
       "descriptionHtml": null
     },
@@ -85,7 +94,7 @@
       "title": "REPL",
       "parentId": null,
       "depth": 0,
-      "order": 8,
+      "order": 9,
       "path": "repl",
       "descriptionHtml": null
     },
@@ -94,7 +103,7 @@
       "title": "Screen Recording",
       "parentId": null,
       "depth": 0,
-      "order": 9,
+      "order": 10,
       "path": "screen-recording",
       "descriptionHtml": null
     },
@@ -103,7 +112,7 @@
       "title": "SEO",
       "parentId": null,
       "depth": 0,
-      "order": 10,
+      "order": 11,
       "path": "seo",
       "descriptionHtml": null
     },
@@ -112,7 +121,7 @@
       "title": "Text manipulation",
       "parentId": null,
       "depth": 0,
-      "order": 11,
+      "order": 12,
       "path": "text-manipulation",
       "descriptionHtml": null
     },
@@ -121,7 +130,7 @@
       "title": "Web Development Utilities",
       "parentId": null,
       "depth": 0,
-      "order": 12,
+      "order": 13,
       "path": "web-development-utilities",
       "descriptionHtml": null
     }
@@ -525,6 +534,16 @@
       "description": "Minify jpg, png and webp images",
       "descriptionHtml": "<p>Minify jpg, png and webp images</p>",
       "order": 10,
+      "tags": []
+    },
+    {
+      "id": "pairmodoro",
+      "sectionId": "productivity",
+      "title": "Pairmodoro",
+      "url": "https://pairmodoro.com/",
+      "description": "Group pomodoro timer: share a link and focus with 2 to 8 people on the same clock; the chat opens only on breaks",
+      "descriptionHtml": "<p>Group pomodoro timer: share a link and focus with 2 to 8 people on the same clock; the chat opens only on breaks</p>",
+      "order": 0,
       "tags": []
     },
     {
