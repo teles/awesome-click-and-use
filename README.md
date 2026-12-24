@@ -8,6 +8,7 @@ Useful and awesome online tools that I often use. No download, no signup require
 
 - [ChatGPT](https://chat.openai.com/chat) - Dialogue optimized model
 - [GitIngest](https://gitingest.com/) - AI-powered tool to query and analyze your Git repositories for insights and understanding.
+- [Health Vietnam](https://healthvietnam.com) - Zero-signup, browser-private platform with 60 interactive clinical calculators (WHO Asia-Pacific & international guidelines), 52 evidence-based health quizzes (28 specialties), 134,700+ Vietnam medical & BHYT facility lookup, and 15-language AI health Q&A (`/ask`) — open source ([GitHub](https://github.com/healthvietnam/healthvietnam.com)), educational reference only, Zero-PHI.
 - [NotebookLM](https://notebooklm.google.com/) - AI-powered tool from Google for creating structured notes and assisting with research.
 
 ## Colors
