@@ -73,6 +73,7 @@ Useful and awesome online tools that I often use. No download, no signup require
 
 - [AutoRegex](https://www.autoregex.xyz/) - Convert from English to RegEx with Natural Language Processing
 - [Debuggex](https://www.debuggex.com/) - Visual tool for building and debugging regular expressions
+- [Online Ctrl+H](https://ctrlh.pages.dev/) - Free find and replace in the browser, with regex, match case and whole word; no signup, text never leaves your browser
 - [ReDos checker](https://devina.io/redos-checker) - Examine regular expressions for potential Denial of Service vulnerabilities
 - [Regex101](https://regex101.com/) - Build, test and debug regular expressions
 - [Regexper](https://regexper.com/) - Visualize regular expressions
