@@ -22,3 +22,5 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: awesome-pages/awwwesome@v0
+        with:
+          url: https://teles.dev.br/awesome-click-and-use/

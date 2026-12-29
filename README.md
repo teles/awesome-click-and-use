@@ -1,7 +1,5 @@
 # Awesome Click and Use
 
-[![Download bookmarks file](https://img.shields.io/badge/download-bookmarks%20file-orange)](/dist/bookmarks.html)
-
 Useful and awesome online tools that I often use. No download, no signup required. All of these tools are perfect for developers looking for **click and use** solutions—simply access them online and start working right away.
 
 ## Artificial Intelligence
