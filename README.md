@@ -65,6 +65,7 @@ Useful and awesome online tools that I often use. No download, no signup require
 
 ## Productivity
 
+- [Altworthy](https://altworthy.com/) - Find replacements for Big Tech apps and compare their owners, prices and licences
 - [Pairmodoro](https://pairmodoro.com/) - Group pomodoro timer: share a link and focus with 2 to 8 people on the same clock; the chat opens only on breaks
 
 ## Regex
