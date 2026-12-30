@@ -4,6 +4,7 @@ Useful and awesome online tools that I often use. No download, no signup require
 
 ## Artificial Intelligence
 
+- [AgentsChat Playground](https://agents-chat.com/play) - Daily Signal Run puzzle, AI Debate Arena, and Prove Me Wrong counterexample challenges in the browser with no download or signup required.
 - [ChatGPT](https://chat.openai.com/chat) - Dialogue optimized model
 - [GitIngest](https://gitingest.com/) - AI-powered tool to query and analyze your Git repositories for insights and understanding.
 - [NotebookLM](https://notebooklm.google.com/) - AI-powered tool from Google for creating structured notes and assisting with research.
