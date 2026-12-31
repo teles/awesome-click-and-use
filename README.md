@@ -110,3 +110,4 @@ Useful and awesome online tools that I often use. No download, no signup require
 - [Mocky Designer](https://designer.mocky.io/design) - Create and customize mock APIs instantly, with options to design and share JSON responses.
 - [ReqBin](https://reqbin.com/) - Online tool for testing HTTP requests, including GET, POST, PUT, and DELETE, directly in the browser.
 - [Visual CSP](https://visual-csp.pages.dev/) - A visual tool for building and understanding Content Security Policy (CSP) headers.
+- [ZeroLog Pipeline Converter](https://pipeline-converter.zerolog.ch/) - Convert CI/CD pipelines between 12 platforms, such as GitHub Actions and GitLab CI, locally in the browser
