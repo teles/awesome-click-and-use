@@ -1,6 +1,5 @@
 description: Useful and awesome online tools that I often use. No download, no
   signup required.
 theme:
-  name: poster
-  color: "#7c3aed"
-  font: inter
+  name: toolbox
+  note: No signup · No download · No paywall
