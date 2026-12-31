@@ -2,6 +2,8 @@
 
 Useful and awesome online tools that I often use. No download, no signup required. All of these tools are perfect for developers looking for **click and use** solutions—simply access them online and start working right away.
 
+**Contributing:** pull requests opened by AI are not accepted and are closed without review. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening one.
+
 ## Artificial Intelligence
 
 - [ChatGPT](https://chat.openai.com/chat) - Dialogue optimized model
