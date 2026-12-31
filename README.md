@@ -13,7 +13,6 @@ Useful and awesome online tools that I often use. No download, no signup require
 - [Color Designer](https://colordesigner.io/) - Several useful tools including conversion between color models, color palette from image, and a visually appealing gradient generator
 - [Colors stacks](https://lokeshdhakar.com/projects/color-stacks/) - A color palette generator for design systems
 - [Kigen Color](https://kigen.design/color) - Color palette generator and design tool
-- [Tailwind CSS Color Generator](https://uicolors.app/create) - Tool for generating and customizing Tailwind color palettes; includes paid features
 
 ## CSS to copy
 
