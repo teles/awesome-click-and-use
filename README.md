@@ -57,6 +57,7 @@ Useful and awesome online tools that I often use. No download, no signup require
 - [Cleanup Pictures](https://cleanup.pictures/) - Remove unwanted objects from photos
 - [favicon.io](https://favicon.io/) - Create favicons using text, images or emojis
 - [Image Resizer](https://imageresizer.com/) - Resize images online without loss of quality
+- [Metadata Remover](https://metadataremover.ai/) - Inspect and remove image metadata, such as camera and location data, locally in the browser
 - [Remove.bg](https://www.remove.bg/pt-br/upload) - Remove image backgrounds automatically
 - [Squish](https://squish.addy.ie/) - Compress and convert images to AVIF, JPEG, JPEG XL, PNG, or WebP formats, powered by Squoosh
 - [SVGOMG](https://jakearchibald.github.io/svgomg/) - Optimize and minify SVG files easily with a user-friendly interface
