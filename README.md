@@ -6,9 +6,7 @@ Useful and awesome online tools that I often use. No download, no signup require
 
 ## Artificial Intelligence
 
-- [ChatGPT](https://chat.openai.com/chat) - Dialogue optimized model
 - [GitIngest](https://gitingest.com/) - AI-powered tool to query and analyze your Git repositories for insights and understanding.
-- [NotebookLM](https://notebooklm.google.com/) - AI-powered tool from Google for creating structured notes and assisting with research.
 
 ## Colors
 
@@ -31,7 +29,7 @@ Useful and awesome online tools that I often use. No download, no signup require
 - [DiffChecker](https://www.diffchecker.com/) - Compare two different files line by line
 - [JSON Crack](https://jsoncrack.com/) - Visualize your JSON data instantly into graphs
 - [JSON to CSV](https://csvjson.com/json2csv) - Transform JSON data to CSV file
-- [JSON to TypeScript](https://quicktype.io/typescript) - Instantly generate TypeScript interfaces from JSON.
+- [JSON to TypeScript](https://app.quicktype.io/) - Instantly generate TypeScript interfaces from JSON.
 - [JWT.io](https://jwt.io/) - JSON Web Token (JWT) Debugger
 - [Mr. Data Converter](https://shancarter.github.io/mr-data-converter/) - Convert spreadsheet data into JSON, XML, SQL and more
 - [QuickChart](https://quickchart.io/sandbox) - API for generating charts and visualizations via URL
@@ -42,9 +40,8 @@ Useful and awesome online tools that I often use. No download, no signup require
 - [Excalidraw](https://excalidraw.com/) - Create sketch hand-drawn-like diagrams
 - [FossFLOW](https://stan-smith.github.io/FossFLOW/) - Create isometric diagrams and illustrations in the browser; an open-source isometric diagramming tool
 - [GitDiagram](https://gitdiagram.com/) - Generate visual diagrams to represent Git branches and commit history.
-- [Markmap](https://markmap.js.org/repl) - Build interactive mindmaps using markdown
+- [Markmap](https://markmap.js.org/editor) - Build interactive mindmaps using markdown
 - [Mermaid live editor](https://mermaid-js.github.io/mermaid-live-editor/edit) - Create and share diagrams using markdown language
-- [Mind Meister](https://www.mindmeister.com/) - Tools for easily create mind maps
 
 ## Guides
 
@@ -58,7 +55,6 @@ Useful and awesome online tools that I often use. No download, no signup require
 - [favicon.io](https://favicon.io/) - Create favicons using text, images or emojis
 - [Image Resizer](https://imageresizer.com/) - Resize images online without loss of quality
 - [Metadata Remover](https://metadataremover.ai/) - Inspect and remove image metadata, such as camera and location data, locally in the browser
-- [Remove.bg](https://www.remove.bg/pt-br/upload) - Remove image backgrounds automatically
 - [Squish](https://squish.addy.ie/) - Compress and convert images to AVIF, JPEG, JPEG XL, PNG, or WebP formats, powered by Squoosh
 - [SVGOMG](https://jakearchibald.github.io/svgomg/) - Optimize and minify SVG files easily with a user-friendly interface
 - [SVG Optimizer](https://svgoptimizer.com/) - Minify svg files
@@ -81,9 +77,7 @@ Useful and awesome online tools that I often use. No download, no signup require
 
 ## REPL
 
-- [Google Colab](https://colab.research.google.com/) - Run Python snippets online
 - [Jasmine template for Codepen](https://codepen.io/teles/pen/aKrBrg) - Template for using Jasmine on codepen
-- [PHP CLI](https://replit.com/languages/php_cli) - Compile and test PHP code
 - [Prettier Playground](https://prettier.io/playground/) - Online tool for automatic code formatting
 - [Typescript playground](https://www.typescriptlang.org/play) - Typescript online REPL
 
@@ -94,7 +88,6 @@ Useful and awesome online tools that I often use. No download, no signup require
 ## SEO
 
 - [Bulk Redirect Checker Tool](https://www.redirect-checker.org/bulk-redirect-checker.php) - Check multiple redirects
-- [LinkedIn Post Checker](https://www.linkedin.com/post-inspector/inspect/teles.dev.br) - Check metadata for your page
 - [Rich Results](https://search.google.com/test/rich-results) - Check your structured data
 
 ## Text manipulation
